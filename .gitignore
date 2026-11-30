@@ -1,0 +1,12 @@
+# Runtime / logs
+*.log
+figma-tools.json
+figma-client-stderr.log
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db

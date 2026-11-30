@@ -1,0 +1,23 @@
+{
+  "name": "AIConnect for Figma",
+  "id": "1647634931958303602",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": [
+    "figma",
+    "figjam"
+  ],
+  "permissions": [],
+  "networkAccess": {
+    "allowedDomains": [
+      "ws://localhost:3055"
+    ],
+    "reasoning": "Connects to a local MCP relay over a WebSocket so an AI agent can read and edit the current file. No external network access; no analytics.",
+    "devAllowedDomains": [
+      "http://localhost:3055",
+      "ws://localhost:3055"
+    ]
+  },
+  "documentAccess": "dynamic-page"
+}
